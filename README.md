@@ -6,6 +6,10 @@ The project contains Terraform configuration only. It does not deploy standalone
 
 ## Architecture
 
+![CloudSentinel architecture diagram](docs/cloudsentinel-architecture.svg)
+
+[Open the standalone SVG architecture diagram](docs/cloudsentinel-architecture.svg).
+
 ```text
 AWS activity and supported data sources
                  |
@@ -45,7 +49,9 @@ Terraform creates the GuardDuty detector and does not explicitly configure optio
 ├── main.tf           GuardDuty, EventBridge, SNS, SQS, and scoped policies
 ├── outputs.tf        Resource identifiers for operations
 ├── terraform.tfvars.example
-└── README.md
+├── README.md
+└── docs/
+    └── cloudsentinel-architecture.svg
 ```
 
 ## Prerequisites
